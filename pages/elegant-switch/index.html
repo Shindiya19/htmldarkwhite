@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Elegant Switch</title>
+    <link rel="stylesheet" href="../../styles/tokens.css" />
+    <link rel="stylesheet" href="elegant-switch.css" />
+    <script defer src="elegant-switch.js"></script>
+  </head>
+  <body>
+    <main class="page">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero__copy">
+          <p class="hero__eyebrow">Refined interface</p>
+          <h1 class="hero__title" id="hero-title">A neat, elegant page with a light and dark switch.</h1>
+          <p class="hero__description">
+            A calm, editorial layout with soft contrast, thoughtful spacing, and a theme toggle that respects your preference.
+          </p>
+
+          <div class="hero__actions">
+            <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Switch to dark theme">
+              <span class="theme-toggle__track" aria-hidden="true">
+                <span class="theme-toggle__thumb"></span>
+              </span>
+              <span class="theme-toggle__label">Light mode</span>
+            </button>
+            <a class="hero__link" href="#details">Explore details</a>
+          </div>
+        </div>
+
+        <aside class="hero__card" aria-label="Theme preview">
+          <div class="preview-card">
+            <div class="preview-card__header">
+              <span class="preview-card__badge">Today</span>
+              <span class="preview-card__status">Balanced</span>
+            </div>
+            <h2 class="preview-card__title">Elegant, legible, and restrained</h2>
+            <p class="preview-card__text">
+              The page uses warm neutrals, subtle depth, and a measured rhythm so the switch feels integrated rather than bolted on.
+            </p>
+            <div class="preview-card__meter" aria-hidden="true">
+              <span class="preview-card__meter-fill"></span>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <section class="details" id="details" aria-labelledby="details-title">
+        <div class="details__grid">
+          <article class="feature-card">
+            <p class="feature-card__label">Contrast</p>
+            <h2 class="feature-card__title" id="details-title">Readable in both themes</h2>
+            <p class="feature-card__text">Text, surfaces, and borders are tuned for comfortable reading without harsh glare or washed-out shadows.</p>
+          </article>
+          <article class="feature-card">
+            <p class="feature-card__label">Motion</p>
+            <h2 class="feature-card__title">Small, deliberate transitions</h2>
+            <p class="feature-card__text">Theme changes animate gently, keeping the experience polished without becoming noisy or distracting.</p>
+          </article>
+          <article class="feature-card">
+            <p class="feature-card__label">State</p>
+            <h2 class="feature-card__title">Keyboard-friendly control</h2>
+            <p class="feature-card__text">The switch is a real button with proper state, focus treatment, and persistence through reloads.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
